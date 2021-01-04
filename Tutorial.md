@@ -58,8 +58,8 @@ Make sure to add all of these prefabs to the 'Additional Resources' section of t
 I won't go into detail about how to set up dynamic bones as there are many tutorials online for that, though I will give some notes for setting it up in the context of this specific application
 
 * Add the Dynamic Bone scripts to the top-most parent object in the model's hierarchy. This lets you move the entire model around to test the all the bones in play mode.
-* The Script doesn't fully support the distribution curves yet. It imports the position of the keyframes, but the weighting and tangents will likely be off
-* The Script does not support distance disable yet.
+* The DynamicSkins Script doesn't fully support the distribution curves yet. It imports the position of the keyframes, but the weighting and tangents will likely be off
+* The DynamicSkins Script does not support distance disable yet.
 
 ### Setting up the Code
 Press the button to build the dll on the SkinModInfo if you haven't already in order to generate SkinNamePlugin.cs
