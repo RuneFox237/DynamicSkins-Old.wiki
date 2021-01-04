@@ -10,13 +10,15 @@ You will also need to download and extract the DynamicSkinScripts.zip that is lo
 
 There are two ways to add dynamic bones to a model.
 The first is to add the bones directly to the base armature. This is used to add physics to parts of the base mesh, things like tails, ears, hair(as part of the same mesh), breasts, etc.
-We will call these 'Internal Modifications'
+
+We will call these '_Internal Modifications_'
 An example of that looks like this:
 ![](https://i.imgur.com/WxHWFCo.png)
 I usually name the start of these new bones with "Base" so I can easily find them later
 
 The second is to add the bones to a additional mesh that will be attached to the character later. This is used for things like clothes, capes, hair(as a separate mesh), etc.
-We will call these 'External Modifications'
+
+We will call these '_External Modifications_'
 An example of that looks like this:
 ![](https://i.imgur.com/1VXnYHP.png)
 Notice how the skirt is a separate mesh from the base model.
