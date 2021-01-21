@@ -39,7 +39,7 @@ Set up a unity project with KingEnderBrine's skin builder package like you would
 ### Setting up the Prefabs
 You will need to create prefabs of the new bones/meshes that will be loaded into the game alongside the base model.
 
-**NOTE: Make sure to name your Prefabs something easy to find later, preferably with 'prefab' in the name**
+**NOTE: Make sure to name your Prefabs something easy to find later**
 
 Drag and drop the model into the hierarchy view, right click on it and click 'unpack completely'.
 Next, we need to find the modifications we made and make them into prefabs. Each modification will require it's own prefab.
@@ -105,6 +105,8 @@ And finally, make sure to add the modifications to the modification list by typi
 
 The end result should look similar to this: 
 ![](https://i.imgur.com/34ScDLS.png)
+
+NOTE: Make sure that if you are using the root of the prefab as the root for your dynamic bones that they are using the same name as the root of the prefab takes the name of the prefab.
 
 # Building
 Everything should be set up and you should be able to hit the build button in your SkinModInfo to finally build the dll and test it.
