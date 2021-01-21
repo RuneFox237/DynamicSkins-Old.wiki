@@ -79,7 +79,7 @@ Find the names marked in yellow below. These we have to replace with the ones ge
 Examples of what those names look like in SkinNamePlugin.cs
 
 ![](https://i.imgur.com/DtkRx4I.png) 
-![](https://i.imgur.com/D5CjAPN.png?1)
+![](https://i.imgur.com/aW12iFw.png)
 
 **Step 2: This is where the fun begins**
 
