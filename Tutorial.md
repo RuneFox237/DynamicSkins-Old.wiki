@@ -125,3 +125,5 @@ Check that you spelled the names of the prefab, parent bone, and body name corre
 3.  Help, my mesh is all tangled looks like this!
 ![](https://i.imgur.com/kZOlcwe.png)
 This is likely caused by a mismatch between the bone order the mesh expects and what we gave it. If you have an armature in one of your prefabs that splits into two or more children try reordering the children and trying it again.
+
+If you come across any other issues or have some questions about DynamicSkins feel free to ask me on the Risk of Rain 2 Modding Discord. My username there is Minicooper237#4923 
