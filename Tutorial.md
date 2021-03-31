@@ -115,9 +115,11 @@ Everything should be set up and you should be able to hit the build button in yo
 I'll list some common issues that I came across when working on this and how to fix them.
 
 1.  Model looks like a stick figure when I load it into the game: 
+
 Check the Scale in the Import settings from your modeling software to Unity. Sometimes it's set really small.
 
-2. My Model isn't appearing in game
+2. My Model isn't appearing in game:
+
 Check that you spelled the names of the prefab, parent bone, and body name correctly. There will usually be an exception in the debug log if the mod failed to find any of these
 
 3.  Help, my mesh is all tangled looks like this!
