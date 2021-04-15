@@ -93,7 +93,7 @@ Then go down to here:
 
 Where we will make some changes to the Modification() constructor for each modification.
 * The first value is the name of the prefab. Make sure this matches the name of the prefab that put in 'Additional Resources in the SkinModInfo
-* The second value is the name of the bone that we are parenting the prefab to. This is usually something lower case like "pelvis" or "head". Though if you need to, you can look in ChildString.cs for all the bones each default character has.
+* The second value is the name of the bone that we are parenting the prefab to. This is usually something lower case like "pelvis" or "head" and is usually the name of the object the prefab is parented to in the model you have in the Unity Scene. 
 * The third value is the name of the body for the character we are replacing. This is the same name as the one passed into the SkinDefinition for your skin. i.e. "MageBody", "CrocoBody", etc.
 * The fourth value is whether or not the modification affects the base model. Inner Modifications should be set to true. Outer Modifications should be set to false.
 * The fifth value you do not need to touch. leave it as assetBundle.
