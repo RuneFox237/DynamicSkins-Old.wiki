@@ -1,9 +1,11 @@
 I'll be going over how I pull the survivor meshes and armatures from RoR2 post SotV update.
 
 You'll need:
-AssetStudio
-Blender
+* AssetStudio
+* Blender
+* [.py scripts from here](https://github.com/RuneFox237/DynamicSkins/tree/main/RoR2_SotV%20Blender%20Scripts) to fix the models/armatures
 
+## Workflow
 Open Up Asset Studio
 Navigate to:
 File->Load File
