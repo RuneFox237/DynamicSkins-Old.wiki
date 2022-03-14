@@ -1,4 +1,4 @@
-I'll be going over how I pull the survivor meshes and armatures from RoR2 post SotV update.
+I'll be going over how I pull the survivor meshes and armatures from RoR2 post SotV update. It's mostly the same as how we did it pre-SotV but the location is different.
 
 You'll need:
 * AssetStudio
