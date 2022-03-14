@@ -48,5 +48,7 @@ Paste the code for the relevant skin from above in here and hit the play button 
 
 ![image](https://user-images.githubusercontent.com/8129796/158085842-5b9756d5-4907-4d14-8d8c-872ca9e90e4c.png)
 
-From here you should be able to add your skin and import into Unity. i.e. you can follow [KEB's video](https://youtu.be/NzrVKDw-vq4?t=300) starting from 5:00 in
+From here you should be able to add your skin and import into Unity. 
+
+i.e. you can follow [KEB's video](https://www.youtube.com/watch?v=NzrVKDw-vq4&t=133s) starting from 2:13 in
 
