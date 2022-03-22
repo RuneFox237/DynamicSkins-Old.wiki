@@ -3,12 +3,15 @@ I'll be going over how I pull the survivor meshes and armatures from RoR2 post S
 You'll need:
 * AssetStudio
 * Blender
+  * (Make sure to use a version before 3.0. There were some changes made to python functions which cause errors with scripts we will be running. I personally use 2.93.5)
 * [.py scripts from here](https://github.com/RuneFox237/DynamicSkins/tree/main/RoR2_SotV%20Blender%20Scripts) to fix the models/armatures
 
 ## Workflow
 Open Up Asset Studio
 Navigate to:
 File->Load File
+
+Note: if you want the textures for the base model you can try and use File->Load Folder but make sure the model you select from there matches the naming convention detailed below or the script may not work correctly.
 
 ![image](https://user-images.githubusercontent.com/8129796/158085171-904eda71-d44f-433c-bd8c-bd5ca4269006.png)
 
@@ -44,11 +47,16 @@ File -> Import -> fbx - and select the model you exported
 
 go to the Scripting tab in blender and hit new
 
-Paste the code for the relevant skin from above in here and hit the play button at the top
+Paste the code for the relevant skin from above in here and hit the play button at the top.
 
 ![image](https://user-images.githubusercontent.com/8129796/158085842-5b9756d5-4907-4d14-8d8c-872ca9e90e4c.png)
 
+Check the bottom left corner of Blender to see if an error has occurred. If an error has occurred, then even if the model looks fine there may be unseen issues that will only show up later in the process. It is best to double check you have ripped the right model. If you are sure you have the right model and are still getting errors then contact me in the Skin Creation channel of the modding discord.
+
 From here you should be able to add your skin and import into Unity. 
 
-i.e. you can follow [KEB's video](https://www.youtube.com/watch?v=NzrVKDw-vq4&t=133s) starting from 2:13 in
+i.e. you can follow [KEB's video](https://www.youtube.com/watch?v=NzrVKDw-vq4&t=133s) starting from 2:13 in. Make sure to turn on captions.
 
+Note: KEB's video tutorial is rather outdated so some stuff is incorrect now:
+* You don't need to copy and paste the assemblies/dlls into the project anymore, KEB notes this in the captions but I'll reiterate it here.
+* Check the RenderIndexes in the txt file located in the py folder from earlier, this should have the updated RenderIndexes for most survivors
