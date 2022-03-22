@@ -23,7 +23,7 @@ An example of that looks like this:
 ![](https://i.imgur.com/1VXnYHP.png)
 Notice how the skirt is a separate mesh from the base model.
 
-### **Potential Issue: Some characters have weapons that are weighted to bones in the character's armature, like Huntress' bow or Railgunner's Backpack and Rifle. If you are modding a character like this then you will need to also export these meshes from your modified model file as it will have the correct bone positions. Otherwise the weapon may end up skinned to the wrong bones.**
+**Potential Issue: Some characters have weapons that are weighted to bones in the character's armature, like Huntress' bow or Railgunner's Backpack and Rifle. If you are modding a character like this then you will need to also export these meshes from your modified model file as it will have the correct bone positions. Otherwise the weapon may end up skinned to the wrong bones.**
 
  **NOTES:**
  * **The position of the root bone of the armature for this mesh needs to match the position of the bone we will be parenting it to on the base model.**
